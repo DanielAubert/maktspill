@@ -1,0 +1,27 @@
+{
+  "summary": "Forslaget omhandler endringer i skatte- og avgiftslovgivningen med mål om å justere skattebelastningen på næringsliv og privatpersoner. Initiativtakerne mener endringene vil forbedre konkurranseevnen og øke investeringer i norsk økonomi.",
+  "forSide": {
+    "title": "Endringer i skatte- og avgiftslovgivningen II - For",
+    "arguments": [
+      "Redusert skattebyrde vil stimulere økonomisk vekst og investeringer",
+      "Forbedret konkurranseevne for norske bedrifter internasjonalt",
+      "Økt kjøpekraft for husholdningene gjennom lavere skatter"
+    ],
+    "parties": ["FrP", "H"]
+  },
+  "againstSide": {
+    "title": "Endringer i skatte- og avgiftslovgivningen II - Mot",
+    "arguments": [
+      "Forslaget vil føre til betydelig reduksjon i offentlige inntekter",
+      "Kan ikke finansieres uten kutt i viktige velferdstjenester",
+      "Skattelettelser prioriteres feil når mange områder trenger økt ressurser"
+    ],
+    "parties": ["Ap", "Sp", "SV", "MDG", "KrF", "V"]
+  },
+  "aiAnalysis": {
+    "recommendation": "NYANSERT",
+    "reasoning": "Debatten om skattepolitikk krever balanse mellom økt investeringer gjennom skattelettelser og opprettholdelse av offentlige tjenester. Begge sider har økonomiske argumenter, men forslaget mangler finansieringsplan for eventuelle inntektstap.",
+    "alternativeApproach": "En gradvis og målrettet skatteendring rettet mot næring som skaper sysselsetting, kombinert med effektiviseringer i offentlig sektor, kunne være en mer balansert løsning."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

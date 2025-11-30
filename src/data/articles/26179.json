@@ -1,0 +1,27 @@
+{
+  "summary": "Forslaget handler om endringer i statsbudsjettet med ekstra bevilgninger til landbruk og matsikkerhet. Tilhengerne argumenterer for at norsk landbruk trenger økt støtte for å opprettholde matproduksjon og levedyktige gårdsbruk.",
+  "forSide": {
+    "title": "Endringer i statsbudsjettet - Landbruk II - For",
+    "arguments": [
+      "Økt støtte sikrer norsk matproduksjon og selvforsyning",
+      "Bidrar til opprettholdelse av levedyktige gårdsbruk over hele landet",
+      "Styrker lokalsamfunn og distriktene gjennom sterkere landbruks næring"
+    ],
+    "parties": ["Sp", "H"]
+  },
+  "againstSide": {
+    "title": "Endringer i statsbudsjettet - Landbruk II - Mot",
+    "arguments": [
+      "Økt landbruksstøtte øker prisen for forbrukerne",
+      "Midler burde prioriteres til andre områder med større behov",
+      "Norsk landbruk må styrke sin konkurranse kraft, ikke øke subsidier"
+    ],
+    "parties": ["Ap", "FrP", "SV", "MDG", "KrF", "V"]
+  },
+  "aiAnalysis": {
+    "recommendation": "NYANSERT",
+    "reasoning": "Landbruksdebatten balanserer mellom nasjonale selvforsyningsmål, konserveringsaspekter og økonomiske realiteter. Økt budsjettbehov må veies mot andre prioriteringer og forbrukers interesser.",
+    "alternativeApproach": "Målrettet støtte til produktivitetsforbedringer og grønn omstilling i landbruket kunne være mer effektivt enn generell budsjettøkning, og skape konkurranseevne på lang sikt."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

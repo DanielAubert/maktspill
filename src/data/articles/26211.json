@@ -1,0 +1,24 @@
+{
+  "summary": "Valget av medlemmer til fullmaktskomité er en rutinevedtak som gjøres regelmessig på Stortinget. Fullmaktskomitéen har ansvar for å håndtere viktige saker mellom ordinære sesjoner og har bred oppslutning fra alle partier.",
+  "forSide": {
+    "title": "Valg av medlemmer til fullmaktskomité",
+    "arguments": [
+      "Fullmaktskomitéen er nødvendig for å håndtere hastesaker når Stortinget ikke er i sesjon",
+      "En representativ sammensetning fra alle partier sikrer at viktige avgjørelser tas bredt",
+      "Dette er et etablert system som har fungert godt over flere år",
+      "Komiteen gir Stortinget fleksibilitet til å reagere på uforutsette situasjoner"
+    ],
+    "parties": ["Arbeiderpartiet", "Høyre", "Sosialistisk Venstreparti", "Fremskrittspartiet", "Senterpartiet", "Kristelig Folkeparti", "Venstre", "Rødt"]
+  },
+  "againstSide": {
+    "title": "",
+    "arguments": [],
+    "parties": []
+  },
+  "aiAnalysis": {
+    "recommendation": "FOR",
+    "reasoning": "Valg av medlemmer til fullmaktskomité er en nødvendig og etablert praksis for Stortingets fungering. At alle partier er enige viser at dette er et udiskutabelt element i Stortingets organisering. Fullmaktskomitéen sikrer at Stortinget kan håndtere viktige saker effektivt selv når plenum ikke er samlet.",
+    "alternativeApproach": "Det finnes ingen realistisk alternativ til en fullmaktskomité da Stortinget må kunne reagere på hastesaker hele året rundt."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

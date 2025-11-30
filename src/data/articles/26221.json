@@ -1,0 +1,27 @@
+{
+  "summary": "Forslaget tar sikte på å redusere det økonomiske gapet mellom høy- og lavinntektsgrupper gjennom omfordeling av midler. Initiativtakerne mener en mer lik inntektsfordeling vil styrke sosial sammenhengskraft og redusere fattigdom.",
+  "forSide": {
+    "title": "Tette inntektsgapet - alternativt forslag - For",
+    "arguments": [
+      "Økonomisk ulikhet må reduseres for å styrke samfunnets stabilitet",
+      "Omfordeling sikrer at alle har tilgang til grunnleggende levekår",
+      "Mindre inntektsgap gir bedre helse og lavere kriminalitet"
+    ],
+    "parties": ["SV", "MDG"]
+  },
+  "againstSide": {
+    "title": "Tette inntektsgapet - alternativt forslag - Mot",
+    "arguments": [
+      "Aggressiv omfordeling demotiverer arbeidsinnsats og økonomisk insentiv",
+      "Kan skade økonomisk produktivitet og verdiskaping",
+      "Eksisterende velferdssystem håndterer allerede fordelingsspørsmål"
+    ],
+    "parties": ["H", "FrP", "Ap", "Sp", "KrF", "V"]
+  },
+  "aiAnalysis": {
+    "recommendation": "NYANSERT",
+    "reasoning": "Inntektsulikhet er en legitim politisk debatt, men forslaget mangler konkrete mekanismer og presenterer komplekse økonomiske spørsmål som enkle. Både for høy og for lav ulikhet kan være problematisk.",
+    "alternativeApproach": "Fokus på økt investering i utdanning, arbeidstrening og småbedrifter kunne bidra til å redusere inntektsgapet gjennom økt mobilitet og muligheter, snarere enn rent omfordeling."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

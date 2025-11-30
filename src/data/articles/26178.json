@@ -1,0 +1,28 @@
+{
+  "summary": "Forslaget handler om endringer i statsbudsjettet under Landbruksdepartementet relatert til jordbruksoppgjøret. Det ville ha justert midlene tildelt jordbruk og landbrukersamfunnet for 2025.",
+  "forSide": {
+    "title": "Endringer i statsbudsjettet under Landbruksdepartementet - For",
+    "arguments": [
+      "Jordbrukssamfunnet trenger økonomisk støtte for å møte økende kostnader og utsagn",
+      "Bondestandens inntekter har ikke fulgt prisøkningen i samfunnet",
+      "Sterkere jordbruks budsjetter sikrer norsk matproduksjon og selvforsyning"
+    ],
+    "parties": ["Sp"]
+  },
+  "againstSide": {
+    "title": "Endringer i statsbudsjettet under Landbruksdepartementet - Mot",
+    "arguments": [
+      "De bevilgninger som allerede er gitt til landbruk er tilstrekkelige for 2025",
+      "En ekstra budsjettøkning må finansieres gjennom andre kutt eller skatteøkninger",
+      "Jordbruksoppgjøret har allerede vært grundig behandlet under budsjettbehandlingen",
+      "Økonomi fordeling mellom sektorer må skje gjennom ordinær budsjettdebatt"
+    ],
+    "parties": ["Ap", "H", "SV", "MDG", "KrF", "V", "R"]
+  },
+  "aiAnalysis": {
+    "recommendation": "MOT",
+    "reasoning": "Selv om jordbruk er viktig for norsk matproduksjon og landsbygd, viser det massive flertallet mot forslaget at budsjettmidlene anses som tilstrekkelige. Endringer i budsjettprioriteringer bør behandles gjennom ordner mekanismer, ikke gjennom separate bevilgninger i løpet av året.",
+    "alternativeApproach": "En mer omfattende debatt rundt jordbrukets økonomiske vilkår og langsiktig finansieringsmodell, som en del av kommende budsjettbehandlinger, kunne være mer konstruktiv og demokratisk forsvarlig."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

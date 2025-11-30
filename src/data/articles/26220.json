@@ -1,0 +1,28 @@
+{
+  "summary": "Representantforslaget tar sikte på å redusere inntektsgapet mellom «folk og folkevalgte» ved å implementere lønnsbegrensninger eller endringer i hvordan folkevalgte kompenseres. Det reflekterer misnøye med lønnsnivåene for politikere.",
+  "forSide": {
+    "title": "Representantforslag om inntektsgap mellom folk og folkevalgte - For",
+    "arguments": [
+      "Lønnsgapet mellom folkevalgte og arbeidstakere i gjennomsnittet har blitt uakseptabelt stort",
+      "Redusert lønn for politikere kunne signalisere solidaritet med vanlige arbeidstakere",
+      "Mindre lønnsforskjell ville gjøre politisk karriere mindre attraktiv basert kun på økonomi"
+    ],
+    "parties": ["Rødt"]
+  },
+  "againstSide": {
+    "title": "Representantforslag om inntektsgap mellom folk og folkevalgte - Mot",
+    "arguments": [
+      "Folkevalgte må kunne få rimelig lønn for deres ansvar og krever kompetanse",
+      "Lavere lønn risikerer å gjøre politikkjobben utilgjengelig for ordinære folk uten formue",
+      "Lønnsnivåer for folkevalgte bør ikke endres som politisk stunt",
+      "Det finnes legitime grunner til at politisk arbeid kompenseres rimelig"
+    ],
+    "parties": ["Ap", "H", "Sp", "SV", "MDG", "KrF", "V"]
+  },
+  "aiAnalysis": {
+    "recommendation": "MOT",
+    "reasoning": "Mens kritikk av inntektsgap kan være berettiget i enkelte sammenhenger, er argumentet om å redusere lønn for folkevalgte problematisk. Det risikerer å gjøre politisk karriere utilgjengelig for personer uten økonomisk sikkerhet og kan faktisk øke kjøpekraften til færre mennesker. Det omfattende flertallet mot forslaget viser bred enighet om at dette ikke er riktig vei.",
+    "alternativeApproach": "En mer konstruktiv tilnærming ville være å fokusere på å forbedre lønnene for lavtlønnsgrupper i samfunnet og gjøre høyere utdanning mer tilgjengelig, snarere enn å kutte ned lønnene til folkevalgte."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

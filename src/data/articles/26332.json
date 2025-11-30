@@ -1,0 +1,27 @@
+{
+  "summary": "Representantforslaget tar opp bedre betingelser for motorsykkelbransjen i Norge. Forslaget omhandler regelverksendringer og støtteordninger som kan gjøre det mer attraktivt og lønnsomt å arbeide innenfor motorsykkelsektoren. Dette er relevant for både næringsliv og konsumenter.",
+  "forSide": {
+    "title": "Forbedret rammevilkår for motorsykkelbransjen",
+    "arguments": [
+      "Motorsykkelbransjen har møtt økende kostnader og regulatoriske hindringer som truer bærekraften",
+      "Bedre betingelser vil støtte norsk motorsykkelnæring og arbeidsplasser",
+      "Det finnes enkle justeringer av regelverket som kan gjøre betydelig positiv effekt for næringen"
+    ],
+    "parties": ["Arbeiderpartiet", "Høyre", "Senterpartiet", "Fremskrittspartiet", "Sosialistisk Venstreparti", "Rødt", "Miljøpartiet De Grønne", "Kristelig Folkeparti", "Venstre"]
+  },
+  "againstSide": {
+    "title": "Betenkeligheter ved motorsykkelsektoren",
+    "arguments": [
+      "Motorsykler har betydelige miljø- og sikkerhetskostnader som samfunnet må bære",
+      "Statsstøtte til én næringssektor må veies mot andre prioriteringer",
+      "Løsninger bør komme gjennom markedet snarere enn statlig intervensjon"
+    ],
+    "parties": []
+  },
+  "aiAnalysis": {
+    "recommendation": "FOR",
+    "reasoning": "Forslaget fikk bred parlamentarisk støtte (91 for mot 12 mot) og tar opp berettigede utfordringer for motorsykkelbransjen. Å forbedre betingelser for små og mellomstore bedrifter er en rimelig målsetting. Forslaget balanserer hensynet til næringsutvikling med praktiske justeringer heller enn omfattende statlig inngripen.",
+    "alternativeApproach": "En mer måteholden tilnærming kunne vært å gjennomføre en pilot-ordning med utvalgte tiltak før full implementering, for å måle effekten og justere etter behov."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

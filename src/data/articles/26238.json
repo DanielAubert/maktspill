@@ -1,0 +1,27 @@
+{
+  "summary": "Forslaget gjelder tilleggsbevilgninger og omprioriteringer i statsbudsjettet for 2025. Det ville åpnet for å gjøre endringer i budsjettvedtaket for å tilføre midler til enkelte områder eller flytte ressurser mellom kapitler.",
+  "forSide": {
+    "title": "Tilleggsbevilgninger og omprioriteringer - For",
+    "arguments": [
+      "Åpner for fleksibilitet til å reagere raskt på uventede utgifter eller behov som oppstår",
+      "Muliggjør omprioriteringer basert på nye utfordringer eller endringer i konjunkturer",
+      "Kan rette ressurser der de trengs mest når situasjonen endrer seg"
+    ],
+    "parties": ["H"]
+  },
+  "againstSide": {
+    "title": "Tilleggsbevilgninger og omprioriteringer - Mot",
+    "arguments": [
+      "Budsjettvedtaket fra høsten burde respekteres og følges som planlagt",
+      "Innebærer fare for dårlig budsjettdisiplin og uforutsigbarhet i økonomistyringen",
+      "Kan brukes som påskudd for å gjennomføre endringer uten grundig parlamentarisk behandling"
+    ],
+    "parties": ["Ap", "Sp", "SV", "MDG", "KrF", "V", "R"]
+  },
+  "aiAnalysis": {
+    "recommendation": "NYANSERT",
+    "reasoning": "Fleksibilitet i budsjettbehandlingen har både fordeler og ulemper. Å kunne omallokere midler underveis året kan være praktisk, men det risikerer å undergrave demokratisk kontroll over statsfinansene. Det veide ned av at et omfattende flertall motsatte forslaget, noe som indikerer bredspråklet enighet om vigtigheten av budsjettdisiplin.",
+    "alternativeApproach": "En mer begrenset ordning hvor tilleggsbevilgninger kun tillates for virkelig uforutsette og kritiske situasjoner, med streng parlamentarisk kontroll, kunne vært en mellomvei."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

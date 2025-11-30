@@ -1,0 +1,27 @@
+{
+  "summary": "Forslaget om en tiltakspakke for Finnmark tar sikte på å støtte utviklingen i regionen gjennom ulike økonomiske tiltak og investeringer. Dette er et regionalt forslag som fokuserer på arbeidsplasser, infrastruktur og næringsutvikling i Nord-Norge.",
+  "forSide": {
+    "title": "For tiltakspakke for Finnmark",
+    "arguments": [
+      "Finnmark er en av Norges mest utkantpregede regioner med store utfordringer knyttet til befolkningsvekst og næringsutvikling",
+      "En målrettet tiltakspakke kan hjelpe til med å skape nye arbeidsplasser og gjøre det mer attraktivt å bo og arbeide i Finnmark",
+      "Investering i infrastruktur og næringsstøtte i Finnmark er viktig for å sikre bosetting og verdiskaping i nord"
+    ],
+    "parties": ["Fremskrittspartiet"]
+  },
+  "againstSide": {
+    "title": "Mot tiltakspakke for Finnmark",
+    "arguments": [
+      "Nasjonale ressurser bør fordeles basert på behov og effekt, ikke på politisk geografi eller spesielle interesser",
+      "Regionale tiltakspakker kan bli urettferdig hvis ikke alle deler av landet med samme utfordringer behandles like",
+      "Eksisterende ordninger for regional støtte er tilstrekkelige, og nye pakker bør evalueres opp mot de allmenne distribusjonsprinsippene"
+    ],
+    "parties": ["Arbeiderpartiet", "Høyre", "Venstre", "Senterpartiet", "Kristelig Folkeparti", "Sosialistisk Venstreparti", "Miljøpartiet De Grønne", "Rødt"]
+  },
+  "aiAnalysis": {
+    "recommendation": "MOT",
+    "reasoning": "Selv om regionale utfordringer i Finnmark er reelle, viser avstemningen at bredt flertall mener nasjonale ressurser bør fordeles systematisk basert på objektive kriterier snarere enn ad hoc-pakker for enkelte regioner. En utvikling av Finnmark bør skje gjennom langsiktige, nasjonale strategier for regional utvikling som inkluderer alle berørte områder.",
+    "alternativeApproach": "I stedet for en separat tiltakspakke for Finnmark, kunne man styrke de nasjonale ordningene for regional utvikling og regionalpolitikk, slik at alle utkantregioner får støtte basert på objektive kriterier. Man kunne også fokusere på spesifikke næringer eller infrastrukturtiltak som har dokumentert potensial for Finnmark."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

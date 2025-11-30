@@ -1,0 +1,27 @@
+{
+  "summary": "Forslaget handler om endringer i skatte- og avgiftslovgivningen som ville påvirket den norske skattesystemet. Dette er et viktig spørsmål som berører både staten og privatpersoners økonomi, samt næringsliv og verdiskaping.",
+  "forSide": {
+    "title": "For endringer i skatte- og avgiftslovgivningen",
+    "arguments": [
+      "Reformer av skatte- og avgiftssystemet kan gjøre systemet enklere og mer rettferdig for alle grupper",
+      "Endringer kan stimulere næringsaktivitet og økonomisk vekst ved å redusere byrden på næringsdrivende",
+      "Et modernisert skattesystem bedre tilpasset dagens økonomiske realiteter er nødvendig"
+    ],
+    "parties": ["Rødt"]
+  },
+  "againstSide": {
+    "title": "Mot endringer i skatte- og avgiftslovgivningen",
+    "arguments": [
+      "Gjeldende skatte- og avgiftssystem er stabil og forutsigbar, og endringer kan skape usikkerhet",
+      "Forslaget manglet tilstrekkelig utredning av konsekvensene for statens finanser og enkeltgrupper",
+      "Store endringer i skatte- og avgiftssystemet bør gjøres grundig gjennom prosesser med bred oppslutning, ikke gjennom ensidig forslag"
+    ],
+    "parties": ["Arbeiderpartiet", "Høyre", "Venstre", "Senterpartiet", "Kristelig Folkeparti", "Fremskrittspartiet", "Sosialistisk Venstreparti", "Miljøpartiet De Grønne"]
+  },
+  "aiAnalysis": {
+    "recommendation": "MOT",
+    "reasoning": "Med et så bredt flertall mot forslaget signaliserer Stortinget at omfattende endringer i skatte- og avgiftslovgivningen bør gjøres gjennom prosesser med bredere oppslutning og grundigere utredning. Forslaget manglet tilsynelatende tilstrekkelig grunnlag i saklig analyse av konsekvensene. Store systemendringer krever bred enighet.",
+    "alternativeApproach": "I stedet for omfattende endringar av hele skatte- og avgiftssystemet, kunne man gjøre målrettede justeringer av spesifikke elementer etter grundig utredning. En kommisjon kunne gjennomgå systemet helhetlig og foreslå reformer som hadde høyere oppslutning i Stortinget og blant samfunnet."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

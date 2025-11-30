@@ -1,0 +1,27 @@
+{
+  "summary": "Regjeringen foreslo tilleggsbevilgninger til statsbudsjettet for å møte uforutsette utgifter og prioriteringer. Flertallet av Stortinget avviste forslaget og mener at nye prioriteringer må gjøres innenfor eksisterende budsjettramme for å opprettholde finansiell disiplin.",
+  "forSide": {
+    "title": "Tilleggsbevilgninger statsbudsjettet II - For",
+    "arguments": [
+      "Nødvendige midler for å møte uforutsette utgifter og samfunnskritiske behov",
+      "Fleksibilitet i budsjettadministrasjon gir mulighet for rask respons på nye utfordringer",
+      "Investeringer i prioriterte områder kan ikke vente til neste budsjettår"
+    ],
+    "parties": ["H", "FrP"]
+  },
+  "againstSide": {
+    "title": "Tilleggsbevilgninger statsbudsjettet II - Mot",
+    "arguments": [
+      "Tilleggsbevilgninger undergravner budsjettdisiplin og langsiktig økonomisk planlegging",
+      "Nye prioriteringer må gjøres innenfor eksisterende budsjettramme uten å øke de offentlige utgiftene",
+      "Bruken av tilleggsbevilgninger bør være forbeholdt virkelige krisesituasjoner, ikke ordinær politikk"
+    ],
+    "parties": ["Ap", "Sp", "SV", "MDG", "Rødt", "KrF", "V"]
+  },
+  "aiAnalysis": {
+    "recommendation": "MOT",
+    "reasoning": "Tilleggsbevilgninger gjennom året skaper problemer for langsiktig budsjettplanlegging og kan bli til en dårlig vane som undergravner parlamentarisk kontroll med offentlige utgifter. Flertallet har rett i at nye prioriteringer bør håndteres gjennom ordinær budsjettprocess hvor alle poster vurderes samlet.",
+    "alternativeApproach": "En samlet vurdering av alle statlige utgifter og realprioriteter på høsten, med mulighet for omprioriteringer innenfor vedtatt budsjettramme, ville sikre både fleksibilitet og finansiell disiplin. Krisehåndtering kan løses gjennom raskere extraordinær budsjettbehandling hvis virkelig nødvendig."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

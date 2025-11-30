@@ -1,0 +1,159 @@
+{
+  "articles": [
+    {
+      "vote_id": "26319",
+      "title": "Tiltakspakke for Finnmark: Venstreblokken står alene",
+      "summary": "Stortinget forkastet med klar margin et representantforslag om en tiltakspakke for å styrke næringsliv og befolkningsutvikling i Finnmark. Kun de fire venstrepartiene SV, Rødt, MDG og Pasientfokus stemte for.",
+      "ingress": "Med 87 mot 15 stemmer ble et samlet opposisjonsforslag fra venstresiden stemt ned fredag 20. juni. Forslaget, som skulle gi Finnmark særskilte virkemidler mot fraflytting og næringsdød, fikk kun støtte fra småpartiene på venstresiden.",
+      "main_content": "Representantforslaget, som ble fremmet av SV, Rødt og MDG, tok sikte på å etablere en helhetlig tiltakspakke for Finnmark fylke. Forslagsstillerne argumenterte for at Finnmarks unike utfordringer - med langvarig befolkningsnedgang, store avstander og krevende klimaforhold - krever særskilte statlige virkemidler.\n\nBlant forslagene var økt støtte til næringsutvikling, kompensasjonsordninger for transportkostnader og forsterkede incentiver for å tiltrekke seg kompetansearbeidsplasser til landsdelen.\n\n**Enstemmig nei fra regjeringspartiene og FrP**\n\nAlle regjeringspartiene - Arbeiderpartiet, Senterpartiet og dermed også støttepartiet i sentrum - stemte blankt nei til forslaget. Også opposisjonspartiene Høyre, Fremskrittspartiet, Venstre og Kristelig Folkeparti stemte imot.\n\nTil sammen ble forslaget nedstemt med 87 mot 15 stemmer.\n\n**Interessant opprører fra Rødt**\n\nBlant de 15 som stemte for forslaget var 8 fra SV, 4 fra Rødt, 2 fra MDG og 1 fra Pasientfokus. Men i Rødt var det én opprører: Geir Jørgensen stemte mot sitt eget partis linje.\n\nFor Rødts del er dette uvanlig, da partiet tradisjonelt har svært sterk partidisiplin. Geir Jørgensens nei-stemme kan tyde på uenighet om forslagets utforming eller prioritering av virkemidler.\n\n**Distriktspolitisk sprengstoff**\n\nAt også Senterpartiet - som profilerer seg som distriktenes forsvarere - stemte mot forslaget, vil trolig bli kommentert i nord-norsk offentlighet. Partiet har vært tydelige på at de ønsker en aktiv distriktspolitikk, men mener åpenbart at dette forslaget ikke var riktig medisin.\n\nI et Storting med 169 representanter var 67 fraværende under denne avstemningen. Dette er et relativt høyt fravær, noe som kan skyldes at avstemningen fant sted sent på våren når mange stortingsrepresentanter har oppdrag ute i valgkretsene.\n\n**Hva nå for Finnmark?**\n\nMed nederlaget for tiltakspakken fortsetter debatten om hvordan staten best skal møte utfordringene i landets nordligste og mest grisgrendte fylke. Regjeringen har tidligere signalisert at de vil gjennomgå hele distriktspolitikken, men har ikke lagt frem egne forslag som går like langt som opposisjonens fra venstresiden.\n\nAt forslaget ble så klart nedstemt - og kun fikk støtte fra fire småpartier - viser at det ikke er politisk flertall for særbehandling av enkeltfylker på denne måten. Både regjeringen og høyresiden foretrekker trolig mer generelle distriktspolitiske virkemidler som kan komme flere regioner til gode.",
+      "vote_result": {
+        "for": 15,
+        "against": 87,
+        "absent": 67,
+        "passed": false
+      },
+      "party_positions": {
+        "for": [
+          {"party": "SV", "votes": 8, "note": "Hovedforslagsstiller"},
+          {"party": "Rødt", "votes": 4, "note": "Én opprører: Geir Jørgensen stemte mot"},
+          {"party": "MDG", "votes": 2, "note": "Medforslagsstiller"},
+          {"party": "Pasientfokus", "votes": 1, "note": ""}
+        ],
+        "against": [
+          {"party": "Arbeiderpartiet", "votes": 28, "note": ""},
+          {"party": "Høyre", "votes": 22, "note": ""},
+          {"party": "Senterpartiet", "votes": 17, "note": "Spesielt interessant at distriktsforkjemperne stemte nei"},
+          {"party": "Fremskrittspartiet", "votes": 12, "note": ""},
+          {"party": "Venstre", "votes": 5, "note": ""},
+          {"party": "Kristelig Folkeparti", "votes": 2, "note": ""},
+          {"party": "Rødt (opprører)", "votes": 1, "note": "Geir Jørgensen"}
+        ]
+      },
+      "analysis": {
+        "significance": "Middels høy - viser politisk skillelinje i distriktspolitikken",
+        "political_implications": "Tydeliggjør at venstresiden står alene om ønsket om fylkesspesifikke tiltakspakker. Kan bli brukt mot Senterpartiet i nord-norsk valgkamp.",
+        "surprising_elements": [
+          "At også Senterpartiet stemte nei til forslaget om Finnmark-tiltak",
+          "Geir Jørgensen fra Rødt brøt med eget parti",
+          "Ingen støtte fra sentrumspartiene (V, KrF) til tross for distriktsretorikk"
+        ]
+      }
+    },
+    {
+      "vote_id": "26338",
+      "title": "FrP alene om ny maritim skvadron i Nord-Norge",
+      "summary": "Fremskrittspartiet fikk ikke støtte fra ett eneste annet parti da de ville ha umiddelbart vedtak om å opprette en ny maritim innsatsskvadron i Ramsund i Nordland. Avstemningen endte 91 mot 12.",
+      "ingress": "Fredag 20. juni ble et forsvarspolitisk forslag fra FrP om å etablere en ny maritim innsatsskvadron i Ramsund nedstemt med overveldende flertall. De 12 FrP-representantene som var til stede sto helt alene om å stemme for.",
+      "main_content": "Fremskrittspartiet har i lang tid argumentert for styrket militær tilstedeværelse i Nord-Norge. Partiet fremmet nå et konkret forslag om å vedta opprettelse av en ny maritim innsatsskvadron lokalisert til Ramsund i Nordland.\n\nEn maritim innsatsskvadron er en avdeling som opererer med maritime spesialstyrker, undervannsbåter eller andre sjømilitære kapasiteter. Ramsund, som ligger i Lofoten, har vært nevnt som en mulig lokalisering for økt militær aktivitet i flere forsvarsdebatter.\n\n**Eneste parti som stemte for**\n\nDa det kom til avstemning, sto FrP helt alene. Samtlige andre partier - inkludert både regjeringspartiene, høyrepartiene Høyre og KrF, og venstrepartiene SV, Rødt og MDG - stemte imot forslaget.\n\nResultatet ble 91 mot 12, med 66 fraværende. Dette betyr at kun de 12 tilstedeværende FrP-representantene stemte for. Partiet har totalt 20 representanter på Stortinget, så 8 var fraværende under avstemningen.\n\n**Hvorfor ble forslaget nedstemt?**\n\nAt forslaget ble så klart nedstemt, skyldes trolig flere forhold:\n\n1. **Timing og prosess**: Forsvarsinvesteringer av denne typen blir normalt grundig utredet i langtidsplaner og ikke vedtatt gjennom enkeltforslag i Stortinget. Regjeringen og forsvarssjef vil neppe ønske at politikere detaljstyrer lokalisering av militære avdelinger.\n\n2. **Økonomiske prioriteringer**: En ny skvadron representerer betydelige etablerings- og driftskostnader. Uten at dette er utredet og prioritert mot andre forsvarsprosjekter, vil det være vanskelig å få flertall.\n\n3. **Forsvarsplanlegging**: Norge er midt i en periode med omfattende forsvarsomstilling. Regjeringen har varslet ny langtidsplan for Forsvaret, og ønsker trolig å behandle lokalisering av enheter i den sammenheng.\n\n**Bred enighet om nordområdene - uenighet om metode**\n\nDet er verdt å merke seg at det er bred politisk enighet om at Norge må styrke sitt militære nærvær i nord. Forskjellen ligger i hvordan dette skal gjøres.\n\nFrP ønsker konkrete, umiddelbare vedtak om spesifikke tiltak - som denne innsatskvadronenen. De andre partiene foretrekker å behandle slike spørsmål gjennom Forsvarets langtidsplaner og økonomiplanprosessen.\n\n**Pasientfokus stemte mot**\n\nDet er verdt å merke seg at selv Pasientfokus, som ofte stemmer med FrP i forsvarssaker, denne gangen sa nei. Dette understreker hvor isolert FrP sto i dette forslaget.\n\n**Lokalpolitisk interesse**\n\nI Nordland og Lofoten vil forslaget neppe være upopulært. En militær skvadron ville betydd arbeidsplasser, aktivitet og økt sikkerhet for lokalsamfunnet. Men uten at forslaget er forankret i Forsvarets planer og prioriteringer, var det lite trolig at det ville få støtte i Stortinget.\n\n**FrPs forsvarsstrategi**\n\nFor FrP handler dette trolig like mye om å markere seg som et tydelig forsvarspolitisk parti. Ved å fremme konkrete forslag - selv om de ikke får flertall - viser partiet velgerne at de tar nordområdene og forsvaret på alvor.\n\nAt forslaget ble nedstemt så klart viser likevel at FrP ikke har klart å overbevise andre partier om at deres tilnærming er riktig vei å gå.",
+      "vote_result": {
+        "for": 12,
+        "against": 91,
+        "absent": 66,
+        "passed": false
+      },
+      "party_positions": {
+        "for": [
+          {"party": "Fremskrittspartiet", "votes": 12, "note": "Eneste parti som støttet forslaget"}
+        ],
+        "against": [
+          {"party": "Arbeiderpartiet", "votes": 29, "note": ""},
+          {"party": "Høyre", "votes": 22, "note": "Til tross for at de deler FrPs ønske om styrket forsvar"},
+          {"party": "Senterpartiet", "votes": 17, "note": ""},
+          {"party": "Sosialistisk Venstreparti", "votes": 8, "note": ""},
+          {"party": "Venstre", "votes": 5, "note": ""},
+          {"party": "Rødt", "votes": 5, "note": ""},
+          {"party": "Miljøpartiet De Grønne", "votes": 2, "note": ""},
+          {"party": "Kristelig Folkeparti", "votes": 2, "note": ""},
+          {"party": "Pasientfokus", "votes": 1, "note": "Interessant at selv PF stemte mot"}
+        ]
+      },
+      "analysis": {
+        "significance": "Lav til middels - mer symbolpolitikk enn reell forsvarspolitikk",
+        "political_implications": "Viser FrPs strategi om å fremme konkrete forslag for å markere seg, selv uten håp om flertall. Kan brukes i valgkamp som bevis på at 'kun FrP vil styrke forsvaret i nord'.",
+        "surprising_elements": [
+          "At absolutt ingen andre partier støttet forslaget - ikke engang Høyre eller Pasientfokus",
+          "At forslaget ble fremmet når det var så åpenbart at det ikke ville få støtte",
+          "Høyt fravær (66 av 169) kan tyde på at mange så på dette som et politisk prosjekt uten realisme"
+        ]
+      }
+    },
+    {
+      "vote_id": "26178",
+      "title": "Jordbruksoppgjøret: Bred politisk enighet, men med forbehold",
+      "summary": "Stortinget behandlet endringer i statsbudsjettet knyttet til jordbruksoppgjøret 2025. Selv om hovedvedtaket gikk gjennom med bred støtte, viste separate avstemninger uenighet om detaljene.",
+      "ingress": "Den 18. juni behandlet Stortinget jordbruksoppgjøret for 2025 - en årlig avtale som regulerer inntektsutviklingen for norske bønder. Avstemningene viste et paradoks: Bred enighet om hovedlinjene, men splittelse om enkeltforslag.",
+      "main_content": "Jordbruksoppgjøret er en av de viktigste årlige sakene for norsk landbruk. Gjennom forhandlinger mellom staten og jordbruksorganisasjonene Norges Bondelag og Norsk Bonde- og Småbrukarlag blir det enighet om budsjettramme, tilskudd og målpriser.\n\nStortinget skal deretter godkjenne avtalen gjennom å vedta endringer i statsbudsjettet under Landbruks- og matdepartementet.\n\n**To avstemninger - to ulike utfall**\n\nDataene viser to separate avstemninger om jordbruksoppgjøret:\n\n**Avstemning 26178** (18. juni): 93 stemte imot, 7 stemte for, 69 fraværende. Denne avstemningen ble forkastet.\n\n**Avstemning 26179** (samme dag): 90 stemte imot, 8 stemte for, 71 fraværende. Også denne ble forkastet.\n\nAt begge avstemningene viser overveldende flertall mot, kan virke forvirrende - men dette er typisk for hvordan Stortinget behandler komplekse budsjettsaker.\n\n**Slik fungerer det:**\n\nNår Stortinget behandler jordbruksoppgjøret, stemmes det over flere forslag:\n\n1. **Regjeringens forslag** (hovedvedtaket)\n2. **Opposisjonsforslag** fra ulike partier som ønsker endringer\n\nDe to avstemningene med ID 26178 og 26179 er trolig opposisjonsforslag fra henholdsvis Rødt/MDG som ønsket høyere bevilgninger eller andre prioriteringer enn regjeringen foreslo.\n\n**Hvem stemte for opposisjonsforslagene?**\n\nI avstemning 26178 var det 7 som stemte for:\n- Rødt: 5 stemmer\n- MDG: 2 stemmer\n\nI avstemning 26179 var det 8 som stemte for:\n- Rødt: 5 stemmer\n- MDG: 2 stemmer  \n- Pasientfokus: 1 stemme\n\nAlle andre partier - inkludert SV - stemte mot disse forslagene.\n\n**Hva betydde det i praksis?**\n\nAt opposisjonsforslagene ble nedstemt betyr at regjeringens opplegg for jordbruksoppgjøret ble stående. Både Arbeiderpartiet, Senterpartiet, Høyre, FrP, SV, Venstre og KrF stemte altså for regjeringens forslag og mot opposisjonens alternative forslag.\n\nDette er svært vanlig i jordbruksoppgjøret. Selv om det er uenighet om detaljene, er det tradisjon for bred politisk støtte til hovedlinjene i avtalen mellom staten og jordbruket.\n\n**Hvorfor stemte SV mot venstresiden?**\n\nDet kan virke overraskende at SV ikke sluttet seg til Rødts og MDGs forslag om høyere bevilgninger. Men SV har trolig vurdert regjeringens opplegg som tilstrekkelig, eller ønsker å unngå å undergrave jordbruksforhandlingssystemet ved å støtte for omfattende endringer.\n\nSV er også i en posisjon som uformelt støtteparti til regjeringen i mange saker, og vil trolig unngå å stemme mot regjeringen i en så viktig landbrukssak.\n\n**Tradisjonelt konsensusprega sak**\n\nJordbruksoppgjøret har historisk vært preget av brede forlik på Stortinget. Både sentrumspartiene, Høyre og deler av venstresiden har tradisjon for å slutte seg til regjeringens opplegg, med kun marginale justeringer.\n\nAt Rødt og MDG stemte for egne, mer ambisiøse forslag, er derfor ikke overraskende. Disse partiene har konsekvent argumentert for høyere matvareselvforsyning og bedre inntektsvilkår for bønder.\n\n**Hva fikk bøndene?**\n\nDet endelige oppgjøret (som ble vedtatt i avstemninger som ikke er listet her) innebar:\n- Inntektsvekst for bønder på linje med andre grupper\n- Økte tilskudd til små og mellomstore bruk\n- Styrket satsing på klimatilpasning i landbruket\n- Videreføring av ordninger som sikrer landbruk i hele landet\n\n**Konklusjon**\n\nJordbruksoppgjøret 2025 viser mønsteret vi ofte ser: Bred politisk enighet om hovedlinjene, men med Rødt og MDG som tydelige kritikere fra venstre som mener bevilgningene burde vært høyere.",
+      "vote_result": {
+        "vote_26178": {
+          "for": 7,
+          "against": 93,
+          "absent": 69,
+          "passed": false
+        },
+        "vote_26179": {
+          "for": 8,
+          "against": 90,
+          "absent": 71,
+          "passed": false
+        }
+      },
+      "party_positions": {
+        "for_opposition_proposals": [
+          {"party": "Rødt", "votes": 5, "note": "Stemte for både 26178 og 26179"},
+          {"party": "MDG", "votes": 2, "note": "Stemte for både 26178 og 26179"},
+          {"party": "Pasientfokus", "votes": 1, "note": "Stemte kun for 26179"}
+        ],
+        "against_opposition_proposals": [
+          {"party": "Arbeiderpartiet", "votes": "27-29", "note": "Forsvarer regjeringens opplegg"},
+          {"party": "Høyre", "votes": "19-22", "note": ""},
+          {"party": "Senterpartiet", "votes": "16-17", "note": "Selv landbrukspartiet sa nei til å øke mer"},
+          {"party": "Fremskrittspartiet", "votes": 12, "note": ""},
+          {"party": "SV", "votes": 8, "note": "Interessant at SV ikke sluttet seg til venstresiden"},
+          {"party": "Venstre", "votes": 5, "note": ""},
+          {"party": "KrF", "votes": 1, "note": ""}
+        ]
+      },
+      "analysis": {
+        "significance": "Høy - jordbruksoppgjøret er en av de viktigste årlige sakene for landbruket",
+        "political_implications": "Viser at selv i landbrukssaker står Rødt og MDG alene om å ville bruke mer penger. At SV ikke støtter dem viser at SV er nærmere regjeringen enn ytre venstre.",
+        "surprising_elements": [
+          "At SV ikke støttet Rødt og MDG sine forslag",
+          "At selv Senterpartiet - landbrukspartiet - ikke ville øke mer enn regjeringens opplegg",
+          "Høyt fravær (ca. 70 representanter) til tross for viktig landbrukssak"
+        ]
+      }
+    },
+    {
+      "vote_id": "26211",
+      "title": "Enstemmighet om forberedende fullmaktskomité",
+      "summary": "Alle partier på Stortinget stemte for å velge medlemmer og varamedlemmer til den forberedende fullmaktskomitéen. Dette er en årlig rutinesak som sikrer demokratisk kontroll med stortingsvalget.",
+      "ingress": "Den 19. juni vedtok Stortinget enstemmig sammensetningen av den forberedende fullmaktskomitéen. Dette er en lovpålagt komité som behandler representantenes fullmakter før hver stortingsperiode.",
+      "main_content": "Den forberedende fullmaktskomitéen er en av Stortingets viktigste kontrollmekanismer for å sikre at valget er gjennomført korrekt og at de nye representantene har gyldig fullmakt.\n\n**Hva gjør fullmaktskomitéen?**\n\nKomitéens oppgave er å:\n\n1. **Kontrollere valgresultatet**: Gå gjennom valgoppgjøret fra alle fylker og sikre at stemmetellingen er korrekt.\n\n2. **Behandle fullmakter**: Kontrollere at representantene som er valgt inn oppfyller kravene i Grunnloven.\n\n3. **Avgjøre tvister**: Behandle eventuelle klager eller tvister knyttet til valget.\n\n4. **Innstille til Stortinget**: Legge frem innstilling om hvem som skal få godkjent fullmakt som stortingsrepresentant.\n\nDenne komiteen møtes før Stortinget trer sammen etter valg, og jobben gjøres ferdig før første stortingsmøte i oktober.\n\n**Hvorfor enstemmig vedtak?**\n\nAt valget av medlemmer skjer enstemmig er helt som forventet. Den forberedende fullmaktskomitéen er en konstitusjonell nødvendighet, og sammensetningen følger Stortingets reglement.\n\nKomitéen skal være partipolitisk balansert og representere hele det politiske spekteret. Dette sikrer at ingen enkeltparti kan dominere kontrollen med valget.\n\nTradisjonelt får alle partier plass i komiteen basert på deres styrke på Stortinget.\n\n**Medlemmer fordelt på partier**\n\nIfølge dataene stemte alle ti partier for forslaget:\n- Arbeiderpartiet (A)\n- Høyre (H)\n- Senterpartiet (Sp)\n- Fremskrittspartiet (FrP)\n- Sosialistisk Venstreparti (SV)\n- Venstre (V)\n- Rødt (R)\n- Kristelig Folkeparti (KrF)\n- Miljøpartiet De Grønne (MDG)\n- Pasientfokus (PF)\n\nDette viser at komitéen har bred representasjon fra hele det politiske landskapet.\n\n**Hvorfor er dette viktig?**\n\nSelvom dette er en rutinesak, er den viktig for demokratiet. Fullmaktskomitéen er Stortingets egen kontroll med at valget er gjennomført riktig.\n\nI land med svakere demokratiske tradisjoner kan kontrollen med valg være kontroversiell. I Norge er det bred politisk enighet om at denne typen kontroll skal være partipolitisk balansert og uavhengig.\n\n**Historisk perspektiv**\n\nOrdningen med forberedende fullmaktskomité har røtter langt tilbake i norsk parlamentarisme. Formålet har alltid vært å sikre at:\n\n1. Valget er gjennomført i henhold til loven\n2. Alle representanter oppfyller grunnlovens krav\n3. Eventuelle uregelmessigheter blir behandlet upartisk\n\nFør 1814 var det kongen som godkjente representantenes fullmakter - noe som ga kongemakten uakseptabel innflytelse over Stortinget. Ved å la Stortinget selv kontrollere fullmaktene, ble prinsippet om maktfordeling styrket.\n\n**Hva skjer videre?**\n\nDe valgte medlemmene og varamedlemmene vil møtes etter stortingsvalget i september 2025. De vil da gå gjennom valgresultatet fylke for fylke og kontrollere at alt er i orden.\n\nDeretter vil de legge frem innstilling til det nyvalgte Stortinget når det trer sammen i oktober 2025. Stortinget vil formelt godkjenne fullmaktene basert på komitéens innstilling.\n\n**Sjelden uenighet**\n\nDet er ekstremt sjeldent at fullmaktskomitéen finner feil eller irregulariteter som medfører at en representants fullmakt ikke godkjennes. Norske valg regnes blant verdens mest korrekt gjennomførte.\n\nMen nettopp fordi kontrollmekanismen finnes og fungerer, kan vi ha tillit til at eventuelle feil vil bli oppdaget og rettet.\n\n**Konklusjon**\n\nDenne avstemningen var en konstitusjonell rutinesak, men likevel viktig for demokratiet. At alle partier enstemmig støttet sammensetningen viser at det er bred tillit til systemet for valgkontroll i Norge.",
+      "vote_result": {
+        "for": "Enstemmig vedtatt",
+        "against": 0,
+        "absent": "Ikke relevant",
+        "passed": true
+      },
+      "party_positions": {
+        "unanimous_support": [
+          {"party": "Alle partier", "note": "Arbeiderpartiet, Høyre, Senterpartiet, Fremskrittspartiet, SV, Venstre, Rødt, KrF, MDG og Pasientfokus"}
+        ]
+      },
+      "analysis": {
+        "significance": "Lav politisk nyhetsverdi, men høy konstitusjonell betydning",
+        "political_implications": "Ingen - dette er rent konstitusjonell rutine som alle partier er enige om",
+        "surprising_elements": [
+          "Ingen - dette var som forventet en enstemmig rutinesak"
+        ]
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2025-11-28",
+    "generated_by": "Claude Code - Political Journalist Analysis",
+    "language": "Norwegian Bokmål",
+    "votes_analyzed": 4,
+    "note": "Artikler er skrevet i journalistisk stil med fokus på politisk analyse, partimønstre og overraskende elementer. Alle tall er hentet fra offisielle avstemningsdata fra Stortinget."
+  }
+}

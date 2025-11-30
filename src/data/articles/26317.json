@@ -1,0 +1,27 @@
+{
+  "summary": "Forslaget dreier seg om å redusere engangsavgiften for kjøretøy for å gjøre bilkjøp mer rimelig for privatpersoner og næringslivet. Dette er et viktig inngrep i miljø- og transportsektoren som påvirker forbrukeres kjøpekraft og statens inntekter.",
+  "forSide": {
+    "title": "For reduksjon i engangsavgiften for kjøretøy",
+    "arguments": [
+      "Lavere engangsavgift gjør nye og renere kjøretøy mer tilgjengelige for husholdninger med lavere inntekter",
+      "Redusert kostnad for kjøretøy stimulerer etterspørselen og gir positive effekter for bilbransjen og arbeidsplasser",
+      "Høy engangsavgift er regressive skatter som især rammer lavere inntektsgrupper og familier som trenger bil for arbeid"
+    ],
+    "parties": ["Høyre", "Fremskrittspartiet", "Venstre", "Kristelig Folkeparti", "Senterpartiet"]
+  },
+  "againstSide": {
+    "title": "Mot reduksjon i engangsavgiften for kjøretøy",
+    "arguments": [
+      "Engangsavgiften er et viktig virkemiddel for å oppnå klimamål og få flere til å kjøpe kjøretøy med lave utslipp",
+      "Reduksjon i avgiften vil redusere statens inntekter som kunne brukes til annet formål som helse og utdanning",
+      "Høye engangsavgifter bidrar til at eldre biler holdes i drift lengre, noe som øker utslippene samlet sett"
+    ],
+    "parties": ["Arbeiderpartiet", "Sosialistisk Venstreparti", "Miljøpartiet De Grønne", "Rødt"]
+  },
+  "aiAnalysis": {
+    "recommendation": "NYANSERT",
+    "reasoning": "Spørsmålet om engangsavgiften er kompleks da det berører flere viktige politiske målsettinger. På den ene siden gjør reduksjon bilkjøp mer rimelig og kan stimulere økonomien, på den andre siden risikeres det at klimamålene svekkes og statens evne til å finansiere andre områder reduseres. En gradvis tilnærming med differensiering basert på utslippsnivå kunne være et mellomveie.",
+    "alternativeApproach": "I stedet for en generell reduksjon, kunne man ha valgt en differensiert modell hvor kjøretøy med lave utslipp får redusert avgift, mens avgiften på høyutslippskjøretøy økes. Dette ville ivaretatt både økonomiske og klimahensyn samtidig."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "summary": "Regjeringen foreslo endringer i betingelser og regler for motorsykler, inkludert mulige endringer i registrering eller sikkerhetsstandard. Flertallet avviste forslaget og mente at eventuelle regelendringer må utredes grundigere og involvere motorsykkelinteresser før Stortinget tar stilling.",
+  "forSide": {
+    "title": "MC-betingelser II - For",
+    "arguments": [
+      "Oppdaterte sikkerhetsstandard for motorsykler bidrar til redusert ulykkesrisiko",
+      "Regelendringer gjør registrerings- og tillatelsesprosessen mer effektiv",
+      "Moderne betingelser sikrer at eldre og mindre sikre motorsykler faseres ut"
+    ],
+    "parties": ["H", "FrP"]
+  },
+  "againstSide": {
+    "title": "MC-betingelser II - Mot",
+    "arguments": [
+      "Regelendringer for motorsykler må utredes sammen med motorsykkelinteressene og fagmiljøer",
+      "Sikkerhetshensynet må balanseres mot kultuell og hobbybasert verdi av motorsykkelkjøring",
+      "Forslaget mangler tilstrekkelig konsultasjon med både organisasjoner og eiere",
+      "Eventuelle overgangsordninger og kostnader for eksisterende motorsykler er ikke tilstrekkelig analysert"
+    ],
+    "parties": ["Ap", "Sp", "SV", "MDG", "Rødt", "KrF", "V"]
+  },
+  "aiAnalysis": {
+    "recommendation": "NYANSERT",
+    "reasoning": "Trafikksikkerhet er viktig, og sikkerhetsstandarder for motorsykler kan forbedres. Imidlertid krever regelendringer som kan påvirke en etablert hobbysamfunn og kulturell praksis grundig utredning og bred dialog. Flertallet sin kritikk om manglende konsultasjon er berettiget, og prosessen oppfyller ikke kravene til god demokratisk beslutningstaking.",
+    "alternativeApproach": "Et utredningsmandat hvor Statens vegvesen og motorsykkelorganisasjoner samarbeider om å kartlegge sikkerhetsproblemer og utarbeide løsninger som både styrker trafikksikkerhet og respekterer motorsykkelsamfunnets interesser. Vedtakene bør stilles vilkår om implementeringsfase og kompensasjonsordninger."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

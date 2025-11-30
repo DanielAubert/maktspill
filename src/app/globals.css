@@ -1,26 +1,45 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Maktspill fargepalett */
+  --lovebakken-bla: #1A2B4C;
+  --demokrati-rod: #C23B3B;
+  --kompromiss-gronn: #2D8F5C;
+  --papir-hvit: #F8F6F2;
+  --asfalt: #3D3D3D;
+  --galleri-gra: #E8E6E2;
+
+  --background: var(--papir-hvit);
+  --foreground: var(--asfalt);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-lovebakken: var(--lovebakken-bla);
+  --color-demokrati: var(--demokrati-rod);
+  --color-kompromiss: var(--kompromiss-gronn);
+  --color-galleri: var(--galleri-gra);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
 }

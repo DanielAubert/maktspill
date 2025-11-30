@@ -1,0 +1,27 @@
+{
+  "summary": "Representantforslaget om ny boligsosial strategi tar opp hvordan staten kan bedre løse boligkrisen gjennom mer målrettet innsats. Forslaget fokuserer på rimelige boliger, sosial housing og bedre tilgang til bolig for mennesker med lav inntekt. Dette er en sentral politisk debatt om bosituasjonen i Norge.",
+  "forSide": {
+    "title": "Ny strategi for sosial boligpolitikk",
+    "arguments": [
+      "Boligprisene har steget dramatisk og gjør det vanskelig for folk med normal inntekt å eie egen bolig",
+      "En gjennomtenkt boligsosial strategi kan redusere ulikhet og sikre alle tilgang til respektabel bolig",
+      "Investering i sosial housing skaper arbeidsplasser og stimulerer økonomien"
+    ],
+    "parties": ["Arbeiderpartiet", "Sosialistisk Venstreparti", "Rødt", "Miljøpartiet De Grønne"]
+  },
+  "againstSide": {
+    "title": "Markedsorientert tilnærming til boligmarkedet",
+    "arguments": [
+      "Statlig intervensjon i boligmarkedet kan skape distorsjoner og redusere effektiviteten",
+      "Private aktører er ofte bedre egnet til å bygge og forvalte boliger",
+      "Utgifter til sosial housing konkurrerer med andre viktige statlige prioriteringer som helse og utdanning"
+    ],
+    "parties": ["Høyre", "Fremskrittspartiet", "Kristelig Folkeparti", "Venstre", "Senterpartiet"]
+  },
+  "aiAnalysis": {
+    "recommendation": "NYANSERT",
+    "reasoning": "Avstemningen var tett (58 for mot 45 mot), noe som gjenspeiler reell politisk uenighet om mest hensiktsmessige tilnærming til boligspørsmålet. Forslaget har sterke argumenter for økt fokus på sosial boligpolitikk, men det finnes også berettigede bekymringer om offentlig sektor sin effektivitet og prioriteringer. En helhetlig løsning krever sannsynligvis kombinasjonen av både markedsorienterte og statlige tiltak.",
+    "alternativeApproach": "I stedet for et helhetlig boligsosial skifte, kunne man teste begrenset pilotprosjekter med sosial housing i utvalgte områder, medan man samtidig arbeider for å fjerne regulatoriske barrierer som hemmer normal boligbygging."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

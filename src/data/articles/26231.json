@@ -1,0 +1,27 @@
+{
+  "summary": "Forslaget omhandler regulering av pensjoner i 2025 og ville ha justert pensjonsnivåene ifølge en bestemt indeks eller prosentsats. Dette er en sentral politisk debatt omkring verdisikring av pensjonister.",
+  "forSide": {
+    "title": "Regulering av pensjoner i 2025 - For",
+    "arguments": [
+      "Pensjonister må ha lønnsvekst som sikrer at kjøpekraften bevares når prisene stiger",
+      "Det er en oppgave for staten å sikre at pensjonister ikke blir fattigere i reallønner",
+      "Valgte pensjonister og de som er avhengige av pensjon har rettigheter som må respekteres"
+    ],
+    "parties": ["SV"]
+  },
+  "againstSide": {
+    "title": "Regulering av pensjoner i 2025 - Mot",
+    "arguments": [
+      "Forslaget strider mot allerede vedtatte pensjonsregler og avtaler",
+      "En ekstra pensjonsjustering ville medføre betydelige offentlige utgifter som må finansieres",
+      "Det finnes allerede mekanismer for pensjonsjustering som sikrer rimelige forhold"
+    ],
+    "parties": ["Ap", "H", "Sp", "MDG", "KrF", "V", "R"]
+  },
+  "aiAnalysis": {
+    "recommendation": "MOT",
+    "reasoning": "Selv om pensjonistenes kjøpekraft er viktig, viser avstemningen ett klart flertall som mener eksisterende pensjonsreguleringer er tilstrekkelige. Forslaget hadde få tilhengere og ville pålagt staten betydelige nye utgifter uten en klar finansieringsplan.",
+    "alternativeApproach": "En gjennomgang av de ordinære pensjonsreguleringsprinsippene for å sikre at de ivaretar pensjonistenes kjøpekraft, kombinert med målrettede tilskudd til lavinntektspensjonister, kunne vært mer effektivt og bredt støttet."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

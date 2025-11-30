@@ -1,0 +1,24 @@
+{
+  "summary": "Forslaget om endringer i statsbudsjettet under Finansdepartementet inneholder omfordelinger av midler mellom ulike utgiftsposter og eventuelt nye bevilgninger. Slike budsjettkorriger er normale og nødvendige når nye behov eller prioriteringer oppstår i løpet av året.",
+  "forSide": {
+    "title": "For endringer i statsbudsjettet under Finansdepartementet",
+    "arguments": [
+      "Budsjettendringene tillater en mer fleksibel og responsive budsjettdrift som kan tilpasse seg nye behov",
+      "Endringene sikrer at Finansdepartementet kan prioritere områder som har fått økt fokus eller behov",
+      "Omfordelingen av midler gjør at staten kan bruke ressursene mer effektivt der behovet er størst",
+      "De foreslåtte endringene har vært gjennom normal budsjettbehandling og kontroll"
+    ],
+    "parties": ["Arbeiderpartiet", "Høyre", "Senterpartiet", "Sosialistisk Venstreparti"]
+  },
+  "againstSide": {
+    "title": "",
+    "arguments": [],
+    "parties": []
+  },
+  "aiAnalysis": {
+    "recommendation": "FOR",
+    "reasoning": "Endringer i statsbudsjettet under Finansdepartementet er en normal og nødvendig del av budsjettdriften. At både regjeringens partier og opposisjon stemmer for forslaget indikerer at endringene er rimelige og nødvendige for å håndtere endringer i situasjonen og nye prioriteringer som har oppstått.",
+    "alternativeApproach": "En alternativ tilnærming ville være å følge det opprinnelige budsjettet strengt, men det vil ofte føre til ineffektivitet når nye situasjoner oppstår. Fleksible budsjettendringer er derfor en bedre praksis."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

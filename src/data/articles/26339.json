@@ -1,0 +1,28 @@
+{
+  "summary": "Forslaget gjaldt opprettelse av en ny maritim innsatsskvadron i Ramsund for å styrke Norges maritime beredskap. Denne militære investeringen ble forkastet av Stortinget med 60 mot 43 stemmer. Forslaget handler om forsvarsstruktur og ressursallokering til militære formål.",
+  "forSide": {
+    "title": "Styrking av maritim forsvarsberedskap",
+    "arguments": [
+      "En maritim innsatsskvadron i Ramsund vil styrke Norges evne til å beskytte territoriet og sjøressursene",
+      "Plassering i Nord-Norge er strategisk viktig gitt geopolitiske endringer",
+      "Investeringen skaper arbeidsplasser og økonomisk aktivitet i regionen"
+    ],
+    "parties": ["Høyre", "Fremskrittspartiet", "Senterpartiet"]
+  },
+  "againstSide": {
+    "title": "Motstand mot ny militær investeringer",
+    "arguments": [
+      "Norges forsvarskostnader må prioriteres bedre fremfor nye installasjoner",
+      "Eksisterende maritime evner kan oppgraderes og brukes mer effektivt uten nye anlegg",
+      "Forslaget mangler tilstrekkelig økonomisk eller strategisk begrunnelse",
+      "Ressursene kunne bedre brukes på andre områder som samfunnssikkerhet og velferd"
+    ],
+    "parties": ["Arbeiderpartiet", "Sosialistisk Venstreparti", "Rødt", "Miljøpartiet De Grønne", "Kristelig Folkeparti", "Venstre"]
+  },
+  "aiAnalysis": {
+    "recommendation": "MOT",
+    "reasoning": "Forslaget ble forkastet med et relativt klart flertall (60 mot 43), noe som indikerer at Stortinget ikke fant tilstrekkelig begrunnelse for denne investeringen. I en tid med mange konkurrerende behov og økonomiske begrensninger, er det fornuftig å fokusere på optimalisering av eksisterende ressurser. Sterke koalisjoner på venstre og sentrum av politikken signaliserer at utgiftsøkonomiske hensyn veies tyngre enn militær ekspansjon.",
+    "alternativeApproach": "En mer realistisk tilnærming kunne være å gjennomføre en omfattende evaluering av norsk maritim forsvarskapasitet, og deretter implementere målrettede oppgraderinger av eksisterende installasjoner der det fremgår som mest hensiktsmessig."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

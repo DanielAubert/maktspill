@@ -1,0 +1,27 @@
+{
+  "summary": "Forslaget omhandler justering av pensjonsutbetalinger, med fokus på å øke pensjonene for grupper som anses å være spesielt utsatt. Tilhengerne mener dette er nødvendig for å sikre et verdigt pensjonistliv.",
+  "forSide": {
+    "title": "Regulering av pensjoner II - For",
+    "arguments": [
+      "Pensjonistene må få del i økonomisk vekst gjennom høyere pensioner",
+      "Mange pensjonister lever under eller nær fattigdomsgrensen",
+      "Økte pensioner vil stimulere etterspørsel og lokal økonomi"
+    ],
+    "parties": ["SV", "Sp", "KrF"]
+  },
+  "againstSide": {
+    "title": "Regulering av pensjoner II - Mot",
+    "arguments": [
+      "Høyere pensionsutbetalinger må finansieres gjennom høyere skatter eller kutt på andre områder",
+      "Norge har allerede sterke pensjonsordninger sammenlignet internasjonalt",
+      "Målrettete tiltak til utsatte pensjonister er mer kostnadseffektivt enn generell økning"
+    ],
+    "parties": ["H", "Ap", "FrP", "MDG", "V"]
+  },
+  "aiAnalysis": {
+    "recommendation": "NYANSERT",
+    "reasoning": "Pensjondebatten handler om å balansere pensjonistenes behov mot offentlig økonomis bærekraft. Norges pensjonssystem er sterkt, men enkelte grupper kan ha spesielle behov som krever analyse.",
+    "alternativeApproach": "En differensiert tilnærming som sikrer minstestandard for utsatte pensjonister gjennom målrettede tilskudd, kombinert med bredere lønnsvekst for alle pensjonister basert på økonomisk utvikling, kunne være en mer bærekraftig løsning."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

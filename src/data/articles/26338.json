@@ -1,0 +1,27 @@
+{
+  "summary": "Forslaget om etablering av en ny maritim innsatsskvadron i Ramsund går ut på å styrke norsk sjøforsvar og beredskap langs kystkanten. Dette er et forsvarspolitisk forslag som handler om militær kapasitet og nærvær i nord.",
+  "forSide": {
+    "title": "For ny maritim innsatsskvadron i Ramsund",
+    "arguments": [
+      "Norge trenger økt militær beredskap og styrket forsvarspolitisk nærvær langs norgeskysten, særlig i nord",
+      "En maritim innsatsskvadron i Ramsund ville styrke Norges evne til sjøforsvar og kriserespons i norske farvann",
+      "Investering i forsvar og maritime kapasiteter er nødvendig for å ivareta norske interesser i en tid med økt spenning"
+    ],
+    "parties": ["Fremskrittspartiet"]
+  },
+  "againstSide": {
+    "title": "Mot ny maritim innsatsskvadron i Ramsund",
+    "arguments": [
+      "Norge har allerede tilstrekkelig maritim kapasitet gjennom eksisterende forsvarsstyrker og bemanninger",
+      "Nye militære installasjoner bør planlegges gjennom en helhetlig forsvarspolitisk strategi, ikke gjennom enkeltforslag",
+      "Ressurser bør prioriteres basert på Forsvarsdepartementets strategiske vurderinger og ikke pålegges gjennom politiske forslag"
+    ],
+    "parties": ["Arbeiderpartiet", "Høyre", "Venstre", "Senterpartiet", "Kristelig Folkeparti", "Sosialistisk Venstreparti", "Miljøpartiet De Grønne", "Rødt"]
+  },
+  "aiAnalysis": {
+    "recommendation": "MOT",
+    "reasoning": "Det brede flertallet mot forslaget viser at Stortinget mener forsvarsinvesteringer og militær oppbygging bør skje gjennom koordinert forsvarspolitikk og ikke gjennom isolerte forslag. Beslutninger om ny militær kapasitet bør baseres på strategiske analyser fra Forsvaret og Forsvarsdepartementet, ikke på ad hoc-forslag om spesifikke lokalisering.",
+    "alternativeApproach": "I stedet for å etablere en ny innsatsskvadron, kunne man gjennomgå den norske forsvarspolitikken helhetlig og vurdert optimale lokasjoner og kapasiteter basert på strategiske behov. Dette kunne gjøres gjennom et eget stortingsflertall basert på forsvarspolitisk enighet om prioriteringer."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "summary": "Forslaget om en boligsosial strategi II tar sikte på å styrke arbeidet for å sikre alle mennesker en forsvarlig bolig. Det er et område hvor både privat sektor, kommune- og statsnivå må arbeide sammen for å møte utfordringene med boligmangel og høye boligpriser.",
+  "forSide": {
+    "title": "For boligsosial strategi II",
+    "arguments": [
+      "Strategien vil bidra til å redusere boligløshet og sikre tilgang til forsvarlige boliger for alle",
+      "Økt fokus på sosial boligbygging vil hjelpe vanskeligstilte grupper som enslige forsørgere og personer med funksjonsnedsettelser",
+      "Samordning av tiltak mellom kommuner, staten og private aktører skaper bedre resultater"
+    ],
+    "parties": ["Sosialistisk Venstreparti", "Rødt", "Arbeiderpartiet"]
+  },
+  "againstSide": {
+    "title": "Mot boligsosial strategi II",
+    "arguments": [
+      "Strategien innebærer for høye offentlige utgifter og kostbare målrettede tiltak",
+      "Markedsbaserte løsninger og private investeringer er mer kostnadseffektive enn statlig styring",
+      "Kommunene har allerede ansvar for boligsosialt arbeid og trenger ikke nye strategi fra staten",
+      "Fokus bør være på å fjerne planleggings- og regulatoriske barrierer for boligbygging"
+    ],
+    "parties": ["Høyre", "Fremskrittspartiet", "Kristelig Folkeparti"]
+  },
+  "aiAnalysis": {
+    "recommendation": "NYANSERT",
+    "reasoning": "Boligsituasjonen i Norge krever oppmerksomhet, men både statlig intervensjon og markedsbaserte tiltak har fordeler og ulemper. En strategi som kombinerer målrettede tiltak for de mest sårbare gruppene med reformer som øker boligtilbudet, ville være mest effektiv. Viktig er det å sikre at tiltakene faktisk løser problemene og ikke bare øker byråkratiet.",
+    "alternativeApproach": "En hybrid tilnærming som fokuserer på å fjerne regulatoriske barrierer som hindrer boligbygging, kombinert med målrettede støtteordninger for de som ikke kan konkurrere på markedet, kunne være mer kostnadseffektivt enn en omfattende ny strategi."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

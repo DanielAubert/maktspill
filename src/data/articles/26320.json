@@ -1,0 +1,28 @@
+{
+  "summary": "Regjeringen la frem en tiltakspakke for Finnmark med fokus på næringsutvikling, infrastruktur og sysselsetting i landsdelen. Flertallet av Stortinget sa nei til pakken og mener at regionalpolitikken må tas opp i en bredere sammenheng gjennom ordinær budsjettbehandling.",
+  "forSide": {
+    "title": "Tiltakspakke Finnmark II - For",
+    "arguments": [
+      "Finnmark trenger særskilte satsinger for å møte demografiske og økonomiske utfordringer",
+      "Geopolitiske hensyn tilsier at staten må styrke bosetting og virksomhet i nord",
+      "En dedikert pakke viser solidaritet med Nord-Norge og styrker nasjonal samhørighet"
+    ],
+    "parties": ["H", "FrP"]
+  },
+  "againstSide": {
+    "title": "Tiltakspakke Finnmark II - Mot",
+    "arguments": [
+      "Regionalpolitikk må behandles gjennom ordinær budsjettprocess for alle deler av landet",
+      "Ad hoc-pakker skaper ulikheter og dårlig prioritering av nasjonale ressurser",
+      "Finnmark trenger langsiktig plan og forutsigbarhet, ikke midlertidige tiltakspakker",
+      "Andre regioner har like presserende behov som ikke løses gjennom spesielle pakker"
+    ],
+    "parties": ["Ap", "Sp", "SV", "MDG", "Rødt", "KrF", "V"]
+  },
+  "aiAnalysis": {
+    "recommendation": "NYANSERT",
+    "reasoning": "Finnmark har betydelige utfordringer, og det er meningsfullt å ha fokus på regionen. Imidlertid har flertallet et punkt med hensyn til at fokusert budsjettbehandling sikrer bedre transparens og likere behandling av alle deler av landet. Ad hoc-pakker kan også svekkle forståelse for hvilke behov som faktisk løses.",
+    "alternativeApproach": "En strategisk nordmeldingsplan behandlet i Stortinget, med konkrete årlige investeringer inkorporert i ordinært budsjett, ville gi langsiktig forutsigbarhet. Eventuell særskilt satsing på Finnmark bør være del av en nasjonal territoriell plan som både prioriterer nord, men også sikrer lik behandling av andre regioner med tilsvarende utfordringer."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

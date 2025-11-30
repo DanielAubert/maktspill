@@ -1,0 +1,28 @@
+{
+  "summary": "Regjeringen foreslo endringer i engangsavgiften på kjøretøy som del av skattepolitikken. Flertallet avviste forslaget med argumenter om at avgiftsstrukturen ikke bør endres uten bredere konsultasjon og analyse av konsekvensene for bilmarkedet og næringen.",
+  "forSide": {
+    "title": "Endringer i engangsavgiften II - For",
+    "arguments": [
+      "Justeringer i engangsavgiften kan gjøre bilmarkedet mer konkurransedyktig",
+      "Endringene bidrar til økte inntekter for statskassen fra bilsektoren",
+      "Moderne avgiftsstruktur bedre tilpasset dagens kjøretøyteknologi og miljøbehov"
+    ],
+    "parties": ["H", "FrP"]
+  },
+  "againstSide": {
+    "title": "Endringer i engangsavgiften II - Mot",
+    "arguments": [
+      "Engangsavgiftsendringer må baseres på grundig analyse av effekter for bilnæringen og forbrukere",
+      "Hastige endringer i skatt- og avgiftsstrukturen skaper usikkerhet i markedet",
+      "Forslaget mangler konsultasjon med næringen og forbrukernes organisasjoner",
+      "Andre prioriteringer for offentlige utgifter er viktigere enn avgiftsjusteringer"
+    ],
+    "parties": ["Ap", "Sp", "SV", "MDG", "Rødt", "KrF", "V"]
+  },
+  "aiAnalysis": {
+    "recommendation": "NYANSERT",
+    "reasoning": "Avgiftsreformer krever grundig analyse av konsekvenser. Flertallet sin kritikk om manglende grundige vurderinger har vekt, men engangsavgiften er også et viktig politisk verktøy for å styre miljø- og næringsutvikling. Prosessen rundt forslaget synes ikke tilstrekkelig demokratisk og inkluderende.",
+    "alternativeApproach": "Et opprinnelsesmandatet med bransjesamtaler, miljøanalyse og Storting-debatt før konkrete forslag ville gjøre prosessen mer robust. Potensielle avgiftsendringer bør kobles til klare miljø- eller næringsmål, og implementeres gradvis med innfasingsperiode for å sikre markedsstabilitet."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

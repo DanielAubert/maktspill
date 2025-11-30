@@ -1,0 +1,24 @@
+{
+  "summary": "Gjennomgangen av firmabilbeskatningen tar sikte på å evaluere og eventuelt modernisere reglene for hvordan firmabiler beskattes. Dette er et område hvor endringer kan påvirke både arbeidsmarkedet og miljøet betydelig.",
+  "forSide": {
+    "title": "For gjennomgang av firmabilbeskatningen",
+    "arguments": [
+      "Gjennomgangen kan bidra til å gjøre beskatningen mer retferdighetsbasert og kostnadseffektiv",
+      "En oppgjøring av firmabilbeskatningen kan stimulere overgangen til mer miljøvennlige kjøretøy",
+      "Modernisering av reglene sikrer at systemet er tilpasset dagens arbeidsmarked",
+      "En grundig evaluering kan identifisere misbruk og skatteunndragelser"
+    ],
+    "parties": ["Sosialistisk Venstreparti", "Arbeiderpartiet", "Senterpartiet"]
+  },
+  "againstSide": {
+    "title": "",
+    "arguments": [],
+    "parties": []
+  },
+  "aiAnalysis": {
+    "recommendation": "FOR",
+    "reasoning": "En gjennomgang av firmabilbeskatningen er en fornuftig reform som kan bidra til både større rettferdighet i skattsystemet og miljøgevinster. Firmabiler representerer en betydelig skattesubsidi som har røtter i gamle regler som ikke nødvendigvis passer dagens behov. En gjennomgang kan modernisere systemet.",
+    "alternativeApproach": "I stedet for en bred gjennomgang, kunne man fokusere spesifikt på miljømessige insentiver ved å belønne valg av elbiler og andre nullutslippskjøretøy, samtidig som man opprettholder klare regler for øvrig firmabilbruk."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}

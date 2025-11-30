@@ -1,0 +1,27 @@
+{
+  "summary": "Energiministeren ga en redegjørelse om arbeidsmiljø og sikkerhet ved Hammerfest LNG-anlegget. Avstemningen gjaldt godkjenning av denne redegjørelsen, som er en viktig del av kontrollmekanismene for stØrre industriprosjekter på norsk sokkel. Dette er en rutineafstemning om sikkerhet og tilsyn.",
+  "forSide": {
+    "title": "Godkjenning av ministeren sin redegjørelse",
+    "arguments": [
+      "Energiministeren har gitt en grundig redegjørelse om arbeidsmiljø- og sikkerhetstiltak ved Hammerfest LNG",
+      "Stortinget må føre tilsyn med at regjeringen ivaretar HMS-kravene for større industriprosjekter",
+      "Redegjørelsen dokumenterer at nødvendige sikkerhetstiltak er implementert og fungerer"
+    ],
+    "parties": ["Arbeiderpartiet", "Høyre", "Senterpartiet", "Fremskrittspartiet", "Sosialistisk Venstreparti", "Rødt", "Miljøpartiet De Grønne", "Kristelig Folkeparti", "Venstre"]
+  },
+  "againstSide": {
+    "title": "Kritikk av Hammerfest LNG-operasjonen",
+    "arguments": [
+      "Anlegget har hatt gjentatte problemer som reiser spørsmål om styringen",
+      "Redegjørelsen mangler tilstrekkelig informasjon om løsing av identifiserte problemer",
+      "Sterkere krav til dokumentasjon av sikkerhetstiltak burde vært innført før driftsstart"
+    ],
+    "parties": []
+  },
+  "aiAnalysis": {
+    "recommendation": "FOR",
+    "reasoning": "Stortingets tilsyn med arbeidsmiljø og sikkerhet ved større industriprosjekter er en viktig funksjon. Godkjenning av ministeren sin redegjørelse sikrer at Stortinget opprettholder sitt kontrollansvar. Avstemningen viser bred politisk støtte (93 for mot 20 mot), noe som indikerer at redegjørelsen oppfyller nødvendige dokumentasjonskrav.",
+    "alternativeApproach": "Selv om forslaget vedtattes med stort flertall, kunne Stortinget ha krevd at regjeringen presenterer en handlingsplan for ytterligere sikkerhetstiltak dersom problemer hadde blitt identifisert under gjennomgangen."
+  },
+  "generatedAt": "2025-11-28T13:00:00.000Z"
+}
